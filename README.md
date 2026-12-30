@@ -29,7 +29,7 @@
 
 | Project | Description | Tech |
 |--------|-------------|------|
-| [Low-Power CDC DSP](https://github.com/Jonathan-Moradi/Low-Power-CDC-DSP) | FIR filter, async FIFO across two clock domains and UART. Clock gating cuts estimated core dynamic power by 67% | Verilog, Quartus |
+| [Low-Power CDC DSP](https://github.com/Jonathan-Moradi/Low-Power-CDC-DSP) | FIR filter, async FIFO across two clock domains, UART and clock gating. Timing met at 100 MHz | Verilog, Quartus |
 | [16-bit Processor](https://github.com/Jonathan-Moradi/16-bit-processor-verilog) | Custom instruction set with register file, ALU and FSM control unit | Verilog, ModelSim |
 | [DMA Controller](https://github.com/Jonathan-Moradi/dma-controller-vhdl) | Coursework: FSM that moves 16-bit words between two memories without the CPU | VHDL, ModelSim |
 | UniPilot (BSc final project) | Autonomous robot: LiDAR SLAM mapping, obstacle avoidance and YOLO object detection | ROS2, Raspberry Pi 5 |
