@@ -13,15 +13,15 @@
 
 ## 🔭 Current project: [FPGA 3D Scanner](https://github.com/Jonathan-Moradi/3DScanner)
 
-An FPGA accelerator that builds 3D models of real objects from photos. Take 4 photos with a phone, and a web app on a Raspberry Pi 5 returns a 3D model carved by the FPGA.
+**Photos in, 3D model out, carved in hardware.** My FPGA design starts with a solid block of 262,144 voxels and cuts away everything that isn't the object, taking just 2.6 ms per photo. A Raspberry Pi 5 runs the web app: guided photos, interactive 3D view and file export.
 
 <p align="center"><a href="https://github.com/Jonathan-Moradi/3DScanner"><img src="https://raw.githubusercontent.com/Jonathan-Moradi/3DScanner/main/docs/img/carving.gif" alt="A block of voxels is carved into the shape of a mug, one camera view at a time" width="440"></a></p>
 
-- **Design:** carves a 64×64×64 voxel block at one voxel per clock, 100 MHz, on an AMD Zynq-7020
+- **Design:** pipelined Verilog core on an AMD Zynq-7020, one voxel per clock at 100 MHz
 - **Timing:** met at 100 MHz after place and route, with +2.687 ns of slack
 - **On real hardware:** scans over SPI match the software reference in all 262,144 voxels
 - **Tools:** Verilog, AMD Vivado, Python, with an AI-assisted workflow
-- **Next:** a motorized turntable that takes 18 photos with one press
+- **Next:** a motorized turntable for one-press scans: 18 photos, taken automatically
 
 ---
 
