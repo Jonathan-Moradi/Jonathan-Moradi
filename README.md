@@ -7,7 +7,7 @@
 [![Email](https://img.shields.io/badge/Email-yoni22444@gmail.com-blue?style=flat&logo=gmail)](mailto:yoni22444@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yonatan%20Moradi-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/yonatan-moradi/)
 
-4+ years of verifying and debugging hardware at Elbit Systems, and digital design projects of my own in Verilog and VHDL.
+4+ years of verifying and debugging hardware at Elbit Systems, and digital design projects in Verilog and VHDL.
 
 ---
 
@@ -31,7 +31,7 @@ An FPGA accelerator that builds 3D models of real objects from photos. Take 4 ph
 |--------|-------------|------|
 | [Low-Power CDC DSP](https://github.com/Jonathan-Moradi/Low-Power-CDC-DSP) | FIR filter, async FIFO across two clock domains and UART. Clock gating cuts estimated core dynamic power by 67% | Verilog, Quartus |
 | [16-bit Processor](https://github.com/Jonathan-Moradi/16-bit-processor-verilog) | Custom instruction set with register file, ALU and FSM control unit | Verilog, ModelSim |
-| [DMA Controller](https://github.com/Jonathan-Moradi/dma-controller-vhdl) | FSM that moves 16-bit words between two memories without the CPU | VHDL, ModelSim |
+| [DMA Controller](https://github.com/Jonathan-Moradi/dma-controller-vhdl) | Coursework: FSM that moves 16-bit words between two memories without the CPU | VHDL, ModelSim |
 | UniPilot (BSc final project) | Autonomous robot: LiDAR SLAM mapping, obstacle avoidance and YOLO object detection | ROS2, Raspberry Pi 5 |
 
 ---
@@ -45,10 +45,10 @@ An FPGA accelerator that builds 3D models of real objects from photos. Take 4 ph
 `AMD Vivado` `Intel Quartus Prime` `ModelSim` `Zynq-7000` `Cyclone IV`
 
 **Embedded & Systems**  
-`C` `C++` `Python` `Raspberry Pi` `ROS2` `MAVLink`
+`C` `C++` `Python` `Raspberry Pi` `ROS2`
 
 **Protocols**  
-`UART` `SPI` `I2C` `USB` `TCP/IP`
+`UART` `SPI` `I2C`
 
 **Lab Equipment**  
 `Oscilloscope` `Spectrum Analyzer` `Logic Analyzer` `Signal Generator`
